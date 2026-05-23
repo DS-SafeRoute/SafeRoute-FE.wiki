@@ -1,0 +1,11 @@
+## 🏠 Home
+
+## 💁 팀원
+
+## 😎 협업 방식
+
+#### 1️⃣ [팀 규칙](https://github.com/DS-SafeRoute/SafeRoute/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
+
+#### 2️⃣ [컨벤션](https://github.com/DS-SafeRoute/SafeRoute/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98)
+
+#### 3️⃣ [개발 환경 설정](https://github.com/DS-SafeRoute/SafeRoute/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
