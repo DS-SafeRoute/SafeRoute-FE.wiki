@@ -1,6 +1,6 @@
 ## 🏠 Home
 >Safe Route: AI·IoT 기반 실시간 화재 훈련 대피 관리 플랫폼
-Safe Route팀 '데드락' 위키 페이지입니다.
+Safe Route팀 '데드락' FE 위키 페이지입니다.
 
 
 
