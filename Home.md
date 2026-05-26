@@ -23,4 +23,4 @@ Safe Route팀 '데드락' FE 위키 페이지입니다.
 
 #### 4️⃣ [Issue · PR 가이드](https://github.com/DS-SafeRoute/SafeRoute-FE/wiki/4.-Issue-%C2%B7-PR-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
-#### 5️⃣ [5. Husky, MSW, Storybook 가이드](https://github.com/DS-SafeRoute/SafeRoute-FE/wiki/5.-Husky,-MSW,-Storybook-%EA%B0%80%EC%9D%B4%EB%93%9C)
+#### 5️⃣ [Husky, MSW, Storybook 가이드](https://github.com/DS-SafeRoute/SafeRoute-FE/wiki/5.-Husky,-MSW,-Storybook-%EA%B0%80%EC%9D%B4%EB%93%9C)
