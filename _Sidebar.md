@@ -1,7 +1,5 @@
 ## 🏠 Home
 
-## 💁 팀원
-
 ## 😎 협업 방식
 
 #### 1️⃣ [팀 규칙](https://github.com/DS-SafeRoute/SafeRoute-FE/wiki/1.-%ED%8C%80-%EA%B7%9C%EC%B9%99)
